@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+env/
+
+# Django
+*.log
+db.sqlite3
+media/
+staticfiles/
+.env
+
+# Copias de seguridad de la base de datos (pueden tener datos personales)
+backups/files/*.sql
